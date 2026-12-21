@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
-gem "rails", "~> 8.0.2"
+gem "rails", "~> 8.1.4"
 # Use postgresql as the database for Active Record
 gem "pg", "~> 1.1"
 # Use the Puma web server [https://github.com/puma/puma]
@@ -46,8 +46,8 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
 end
 
-gem "devise", "~> 4.9"
-gem "devise-jwt", "~> 0.12.1"
+gem "devise", "~> 5.0"
+gem "devise-jwt", "~> 0.13.0"
 
 gem "caxlsx", "~> 4.2"
 gem "caxlsx_rails", "~> 0.6.4"
